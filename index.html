@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TronksMark · Portafolio de Hugo Daniel Velasco</title>
+<meta name="description" content="Hugo Daniel Velasco · TronksMark. Diseño visual, fotografía y video para marcas, desde Mocoa, Putumayo.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="canonical" href="https://tronksmark.github.io/Portafolio-TM/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TronksMark">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="TronksMark · Portafolio">
+<meta property="og:description" content="Hugo Daniel Velasco · TronksMark. Diseño visual, fotografía y video para marcas, desde Mocoa, Putumayo.">
+<meta property="og:url" content="https://tronksmark.github.io/Portafolio-TM/">
+<meta property="og:image" content="https://tronksmark.github.io/Portafolio-TM/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Portafolio de TronksMark: diseño, fotografía y video">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TronksMark · Portafolio">
+<meta name="twitter:description" content="Hugo Daniel Velasco · TronksMark. Diseño visual, fotografía y video para marcas, desde Mocoa, Putumayo.">
+<meta name="twitter:image" content="https://tronksmark.github.io/Portafolio-TM/img/og.jpg"><link rel="icon" type="image/png" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="claude:search" content="Portafolio web de TronksMark (Hugo Daniel Velasco), diseñador visual y filmmaker de Mocoa, Colombia, enfocado en marcas, música y cultura urbana. Muestra diseño (pósters, portadas, flyers y menús) y fotografía en tiras verticales curvas que se recorren con la rueda del mouse, con vista ampliada, además de videos, además de experiencia, formación y contacto. Incluye un manifiesto donde el cursor deja un rastro naranja y un menú desplegable en la barra superior. Tiene polaroids que se pueden arrastrar, cursor propio sobre las piezas, apariciones al bajar y etiquetas escritas a mano. Abre con una animación del logo que se dibuja en trazo naranja y luego una carpeta de papel con piezas asomando y un botón para abrir el portafolio. Estética urbana y minimalista: fondo negro, tipografía condensada, semitono y collage de polaroids.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Permanent+Marker&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--ink:#efeee9;--soft:#9a9a94;--line:#262624;--or:#ff5a1f;--paper:#efeee9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.08;z-index:60;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:.92;margin:0;text-transform:uppercase}
+h2{font-size:clamp(48px,8vw,100px)}
+a{color:inherit}html{scroll-padding-top:70px;scroll-behavior:smooth}img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(64px,10vw,120px) 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;font:700 15px "Space Grotesk",sans-serif;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
+.btn.p{background:var(--or);border-color:var(--or);color:#0b0b0b}
+.btn:hover{background:var(--ink);color:#0b0b0b;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.lead{font-size:18px;color:#c8c7c1;max-width:34em}
+.hand{font-family:"Permanent Marker",cursive;color:var(--or)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;overflow:hidden}
+#intro:not(.live){animation:introsafe 0s 9s forwards}
+#intro>svg{width:clamp(280px,58vw,620px);max-width:84vw;height:auto;overflow:visible}
+#intro .ln path{fill:none;stroke:#ff5a1f;stroke-width:.7;stroke-linecap:round;stroke-linejoin:round}
+#intro .fl{opacity:0}
+#introSkip{position:absolute;z-index:5;right:clamp(16px,4vw,40px);bottom:clamp(16px,4vw,32px);min-height:44px;padding:0 16px;border:1px solid var(--line);background:none;color:var(--soft);font:700 13px "Space Grotesk",sans-serif;text-transform:uppercase;cursor:pointer}
+#introSkip:hover{color:var(--ink);border-color:var(--ink)}
+@keyframes introsafe{to{visibility:hidden}}
+@media(max-width:500px){#intro>svg{width:58vw;margin-bottom:16vh}#introSkip{min-height:38px;padding:0 12px;font-size:11px}}
+#fs{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:clamp(26px,4vh,40px);padding:16px}
+#fs[hidden]{display:none}
+.fold{position:relative;width:min(560px,86vw);aspect-ratio:1.42}
+.fback,.ffront{position:absolute;left:0;right:0;bottom:0;border-radius:6px}
+.fback{top:9%;background:#e3d6b4;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.fback::before{content:"";position:absolute;left:4%;top:-7%;width:34%;height:9%;background:inherit;border-radius:10px 10px 0 0}
+.ftab{position:absolute;left:4%;top:-6%;width:34%;text-align:center;font:700 clamp(9px,1.6vw,12px) "Space Grotesk",sans-serif;color:#5a4a2e;letter-spacing:.5px}
+.ph{position:absolute;width:44%;height:auto;aspect-ratio:4/5;object-fit:cover;box-shadow:0 8px 18px rgba(0,0,0,.35);border:5px solid #fbf8ef}
+.ph1{left:8%;top:-2%;rotate:-8deg}.ph2{left:30%;top:-9%;rotate:3deg;width:40%}.ph3{left:50%;top:-4%;rotate:9deg}.ph4{left:63%;top:8%;rotate:16deg;width:36%}.ph5{left:2%;top:14%;rotate:-16deg;width:34%}
+.ffront{top:24%;background:#f4ecd4;background-image:radial-gradient(rgba(90,74,46,.07) 1px,transparent 1.4px);background-size:5px 5px;clip-path:polygon(0 9%,1.5% 0,30% 0,33% 9%,100% 9%,100% 100%,0 100%);box-shadow:inset 0 6px 0 rgba(255,255,255,.5)}
+.note{position:absolute;left:7%;top:20%;width:38%;padding:8% 6% 7%;background:#fbf8ef;rotate:-5deg;box-shadow:0 6px 14px rgba(0,0,0,.18);color:#1a1a1a}
+.note b{display:block;font:400 clamp(18px,3.6vw,30px) "Permanent Marker",cursive;line-height:1}
+.note small{display:block;margin-top:6px;font:700 clamp(8px,1.4vw,11px) "Space Grotesk",sans-serif;letter-spacing:.4px;color:#5a4a2e}
+.note svg{position:absolute;left:-12%;top:8%;width:34%;rotate:-20deg}
+.fsig{position:absolute;left:52%;top:24%;height:56%;width:auto;rotate:-8deg;opacity:.85}
+.flogo{position:absolute;right:6%;bottom:9%;width:24%;height:auto;filter:invert(1) brightness(.2)}
+.fold2{position:relative;width:min(820px,94vw);aspect-ratio:1098/667}.fold2 img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;user-select:none;border:0;box-shadow:none;aspect-ratio:auto;object-fit:fill;rotate:0deg}
+.fopen{min-height:52px;padding:0 28px;border:0;border-radius:999px;background:#ff5a1f;color:#0b0b0b;font:700 17px "Space Grotesk",sans-serif;cursor:pointer;transition:transform .2s}
+.fopen:hover{transform:scale(1.05)}.fopen:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.fhint{font:400 15px "Permanent Marker",cursive;color:var(--or);rotate:-4deg;margin-top:-14px}
+</style>
+<div id="intro"><svg viewBox="-2 -2 296.8 122.1" role="img" aria-label="Logo TronksMark"><g class="lg"><g class="ln" aria-hidden="true"><path d="M4.1 14.8 L0.1 44.2 L24.3 44.2 L26.3 43.7 L27.8 42.8 L29.4 41.0 L30.2 39.0 L33.5 14.8Z" data-d="0"/><path d="M69.9 0.0 L40.4 0.0 L25.6 108.0 L24.2 113.2 L21.8 118.0 L49.1 117.9 L50.4 117.5 L52.3 116.3 L54.0 113.9 L54.6 111.2Z" data-d="90"/><path d="M72.7 14.8 L68.7 44.2 L93.0 44.2 L94.9 43.7 L96.4 42.8 L98.0 41.0 L98.8 39.1 L102.1 14.8Z" data-d="180"/><path d="M138.5 0.0 L109.0 0.0 L94.3 107.4 L93.1 112.4 L91.8 115.5 L90.4 118.0 L117.7 117.9 L119.0 117.5 L120.9 116.3 L122.6 113.9 L123.3 110.5Z" data-d="270"/><path d="M158.5 22.6 L158.5 27.3 L167.6 27.4 L167.6 53.0 L172.7 53.0 L172.7 27.4 L181.7 27.3 L181.7 22.6Z" data-d="120"/><path d="M195.8 29.6 L193.1 29.7 L191.1 30.3 L189.8 31.1 L188.2 33.0 L188.1 30.2 L183.0 30.2 L183.0 53.0 L188.1 53.0 L188.1 39.1 L188.4 37.8 L189.3 36.1 L190.4 35.1 L191.4 34.6 L192.8 34.3 L195.9 34.5Z" data-d="167"/><path d="M208.6 29.6 L205.9 30.1 L204.0 30.9 L202.0 32.3 L200.8 33.6 L199.8 35.1 L198.8 37.5 L198.3 40.2 L198.3 43.1 L198.8 45.8 L199.4 47.4 L200.5 49.3 L202.0 51.0 L204.0 52.4 L205.6 53.1 L207.8 53.6 L210.5 53.7 L212.6 53.4 L214.4 52.8 L216.1 51.9 L218.4 49.8 L219.3 48.5 L220.5 45.7 L221.0 42.8 L221.0 40.5 L220.7 38.4 L219.8 35.7 L218.8 34.0 L217.5 32.5 L215.8 31.2 L213.0 30.0 L210.6 29.6Z" data-d="196"/><path d="M208.9 34.3 L211.4 34.5 L213.5 35.6 L214.4 36.6 L215.1 37.9 L215.7 40.7 L215.5 44.0 L214.7 46.2 L212.6 48.3 L210.3 49.0 L207.9 48.8 L205.9 47.8 L204.4 45.9 L203.6 42.8 L203.7 39.7 L204.6 37.0 L206.4 35.1Z" data-d="207"/><path d="M243.5 31.4 L241.6 30.3 L240.0 29.8 L238.5 29.6 L235.8 29.7 L234.0 30.2 L232.9 30.8 L231.4 32.2 L230.8 33.1 L230.7 30.2 L225.7 30.2 L225.7 53.0 L230.7 53.0 L230.7 39.8 L230.9 38.4 L231.5 36.8 L232.8 35.3 L233.8 34.7 L235.4 34.3 L237.5 34.4 L238.9 34.9 L240.4 36.2 L241.3 38.1 L241.6 40.6 L241.6 53.0 L246.6 53.0 L246.6 38.9 L246.4 36.8 L245.8 34.6 L245.1 33.2Z" data-d="249"/><path d="M252.1 22.6 L252.1 53.0 L257.1 53.0 L257.2 42.1 L265.9 53.0 L272.6 53.0 L263.1 41.7 L271.9 30.2 L265.6 30.2 L257.2 41.1 L257.1 22.6Z" data-d="300"/><path d="M279.8 29.9 L277.2 30.9 L274.9 33.0 L274.3 34.2 L273.9 35.9 L273.9 37.2 L274.3 38.9 L275.8 40.8 L277.6 41.9 L280.3 42.9 L284.2 43.9 L286.7 44.9 L287.5 46.1 L287.3 47.6 L286.4 48.6 L284.6 49.3 L281.8 49.2 L279.9 48.3 L278.8 47.0 L278.4 45.8 L277.9 45.7 L273.2 46.5 L273.6 48.2 L274.7 50.2 L275.7 51.3 L277.1 52.3 L278.9 53.1 L281.2 53.6 L284.3 53.7 L288.2 52.9 L290.5 51.5 L292.2 49.1 L292.6 47.6 L292.6 45.1 L291.9 43.2 L290.6 41.8 L289.1 40.9 L280.1 38.0 L279.1 37.1 L278.9 36.0 L279.3 35.2 L280.3 34.4 L281.5 34.0 L283.3 33.9 L285.0 34.3 L285.9 34.8 L286.8 35.7 L287.3 37.2 L292.5 36.3 L292.1 34.7 L291.3 33.2 L289.9 31.7 L287.4 30.3 L284.0 29.6Z" data-d="340"/><path d="M178.1 64.9 L173.8 95.3 L178.9 95.3 L181.8 75.2 L187.2 91.1 L191.6 91.0 L201.4 75.2 L198.6 95.3 L203.7 95.3 L208.0 64.9 L202.9 64.9 L190.2 85.3 L183.2 64.9Z" data-d="120"/><path d="M213.3 73.8 L211.4 75.9 L210.6 77.5 L210.5 78.3 L215.0 79.4 L215.7 78.0 L217.4 76.7 L218.9 76.3 L221.6 76.4 L223.0 77.0 L223.9 77.9 L224.5 79.3 L224.6 80.7 L215.8 82.0 L213.8 82.7 L211.6 84.1 L210.4 85.6 L209.6 88.0 L209.7 90.7 L210.8 93.2 L212.1 94.5 L213.5 95.3 L215.8 95.9 L218.8 95.9 L220.9 95.4 L222.3 94.7 L223.9 93.3 L224.6 92.3 L224.7 95.3 L229.7 95.3 L229.6 79.7 L228.9 76.8 L227.7 74.7 L226.4 73.5 L225.0 72.7 L221.6 71.9 L217.2 72.1 L215.0 72.8Z" data-d="180"/><path d="M224.7 84.5 L224.6 86.7 L224.1 88.4 L223.1 89.9 L221.7 91.0 L219.8 91.7 L217.7 91.8 L215.9 91.3 L214.8 90.2 L214.5 89.3 L214.6 87.7 L215.1 86.8 L216.2 85.9 L218.9 85.1Z" data-d="189"/><path d="M248.0 71.9 L245.8 71.9 L243.7 72.4 L242.1 73.3 L240.3 75.4 L240.2 72.5 L235.2 72.5 L235.2 95.3 L240.2 95.3 L240.2 82.4 L240.5 80.4 L241.4 78.5 L242.4 77.5 L243.5 76.9 L244.7 76.6 L248.0 76.7Z" data-d="224"/><path d="M252.1 64.9 L252.1 95.3 L257.1 95.3 L257.2 84.4 L265.9 95.3 L272.6 95.3 L263.0 83.9 L271.9 72.5 L265.6 72.5 L257.2 83.4 L257.1 64.9Z" data-d="252"/></g><path class="fl" fill="#efeee9" fill-rule="evenodd" aria-hidden="true" d="M4.1 14.8 L0.1 44.2 L24.3 44.2 L26.3 43.7 L27.8 42.8 L29.4 41.0 L30.2 39.0 L33.5 14.8ZM69.9 0.0 L40.4 0.0 L25.6 108.0 L24.2 113.2 L21.8 118.0 L49.1 117.9 L50.4 117.5 L52.3 116.3 L54.0 113.9 L54.6 111.2ZM72.7 14.8 L68.7 44.2 L93.0 44.2 L94.9 43.7 L96.4 42.8 L98.0 41.0 L98.8 39.1 L102.1 14.8ZM138.5 0.0 L109.0 0.0 L94.3 107.4 L93.1 112.4 L91.8 115.5 L90.4 118.0 L117.7 117.9 L119.0 117.5 L120.9 116.3 L122.6 113.9 L123.3 110.5ZM158.5 22.6 L158.5 27.3 L167.6 27.4 L167.6 53.0 L172.7 53.0 L172.7 27.4 L181.7 27.3 L181.7 22.6ZM195.8 29.6 L193.1 29.7 L191.1 30.3 L189.8 31.1 L188.2 33.0 L188.1 30.2 L183.0 30.2 L183.0 53.0 L188.1 53.0 L188.1 39.1 L188.4 37.8 L189.3 36.1 L190.4 35.1 L191.4 34.6 L192.8 34.3 L195.9 34.5ZM208.6 29.6 L205.9 30.1 L204.0 30.9 L202.0 32.3 L200.8 33.6 L199.8 35.1 L198.8 37.5 L198.3 40.2 L198.3 43.1 L198.8 45.8 L199.4 47.4 L200.5 49.3 L202.0 51.0 L204.0 52.4 L205.6 53.1 L207.8 53.6 L210.5 53.7 L212.6 53.4 L214.4 52.8 L216.1 51.9 L218.4 49.8 L219.3 48.5 L220.5 45.7 L221.0 42.8 L221.0 40.5 L220.7 38.4 L219.8 35.7 L218.8 34.0 L217.5 32.5 L215.8 31.2 L213.0 30.0 L210.6 29.6ZM208.9 34.3 L211.4 34.5 L213.5 35.6 L214.4 36.6 L215.1 37.9 L215.7 40.7 L215.5 44.0 L214.7 46.2 L212.6 48.3 L210.3 49.0 L207.9 48.8 L205.9 47.8 L204.4 45.9 L203.6 42.8 L203.7 39.7 L204.6 37.0 L206.4 35.1ZM243.5 31.4 L241.6 30.3 L240.0 29.8 L238.5 29.6 L235.8 29.7 L234.0 30.2 L232.9 30.8 L231.4 32.2 L230.8 33.1 L230.7 30.2 L225.7 30.2 L225.7 53.0 L230.7 53.0 L230.7 39.8 L230.9 38.4 L231.5 36.8 L232.8 35.3 L233.8 34.7 L235.4 34.3 L237.5 34.4 L238.9 34.9 L240.4 36.2 L241.3 38.1 L241.6 40.6 L241.6 53.0 L246.6 53.0 L246.6 38.9 L246.4 36.8 L245.8 34.6 L245.1 33.2ZM252.1 22.6 L252.1 53.0 L257.1 53.0 L257.2 42.1 L265.9 53.0 L272.6 53.0 L263.1 41.7 L271.9 30.2 L265.6 30.2 L257.2 41.1 L257.1 22.6ZM279.8 29.9 L277.2 30.9 L274.9 33.0 L274.3 34.2 L273.9 35.9 L273.9 37.2 L274.3 38.9 L275.8 40.8 L277.6 41.9 L280.3 42.9 L284.2 43.9 L286.7 44.9 L287.5 46.1 L287.3 47.6 L286.4 48.6 L284.6 49.3 L281.8 49.2 L279.9 48.3 L278.8 47.0 L278.4 45.8 L277.9 45.7 L273.2 46.5 L273.6 48.2 L274.7 50.2 L275.7 51.3 L277.1 52.3 L278.9 53.1 L281.2 53.6 L284.3 53.7 L288.2 52.9 L290.5 51.5 L292.2 49.1 L292.6 47.6 L292.6 45.1 L291.9 43.2 L290.6 41.8 L289.1 40.9 L280.1 38.0 L279.1 37.1 L278.9 36.0 L279.3 35.2 L280.3 34.4 L281.5 34.0 L283.3 33.9 L285.0 34.3 L285.9 34.8 L286.8 35.7 L287.3 37.2 L292.5 36.3 L292.1 34.7 L291.3 33.2 L289.9 31.7 L287.4 30.3 L284.0 29.6ZM178.1 64.9 L173.8 95.3 L178.9 95.3 L181.8 75.2 L187.2 91.1 L191.6 91.0 L201.4 75.2 L198.6 95.3 L203.7 95.3 L208.0 64.9 L202.9 64.9 L190.2 85.3 L183.2 64.9ZM213.3 73.8 L211.4 75.9 L210.6 77.5 L210.5 78.3 L215.0 79.4 L215.7 78.0 L217.4 76.7 L218.9 76.3 L221.6 76.4 L223.0 77.0 L223.9 77.9 L224.5 79.3 L224.6 80.7 L215.8 82.0 L213.8 82.7 L211.6 84.1 L210.4 85.6 L209.6 88.0 L209.7 90.7 L210.8 93.2 L212.1 94.5 L213.5 95.3 L215.8 95.9 L218.8 95.9 L220.9 95.4 L222.3 94.7 L223.9 93.3 L224.6 92.3 L224.7 95.3 L229.7 95.3 L229.6 79.7 L228.9 76.8 L227.7 74.7 L226.4 73.5 L225.0 72.7 L221.6 71.9 L217.2 72.1 L215.0 72.8ZM224.7 84.5 L224.6 86.7 L224.1 88.4 L223.1 89.9 L221.7 91.0 L219.8 91.7 L217.7 91.8 L215.9 91.3 L214.8 90.2 L214.5 89.3 L214.6 87.7 L215.1 86.8 L216.2 85.9 L218.9 85.1ZM248.0 71.9 L245.8 71.9 L243.7 72.4 L242.1 73.3 L240.3 75.4 L240.2 72.5 L235.2 72.5 L235.2 95.3 L240.2 95.3 L240.2 82.4 L240.5 80.4 L241.4 78.5 L242.4 77.5 L243.5 76.9 L244.7 76.6 L248.0 76.7ZM252.1 64.9 L252.1 95.3 L257.1 95.3 L257.2 84.4 L265.9 95.3 L272.6 95.3 L263.0 83.9 L271.9 72.5 L265.6 72.5 L257.2 83.4 L257.1 64.9Z"/></g></svg>
+<div id="fs" hidden>
+<div class="fold2" role="img" aria-label="Carpeta de portafolio de Hugo Daniel con piezas de diseño asomando">
+<img class="fbk" src="img/fold/back.webp" alt=""><img class="ph" src="img/fold/archivo-1.webp" alt="" style="transform-origin:78.0% 69.4%" data-c="78.0,69.4"><img class="ph" src="img/fold/archivo-2.webp" alt="" style="transform-origin:75.5% 33.1%" data-c="75.5,33.1"><img class="ph" src="img/fold/archivo-3.webp" alt="" style="transform-origin:78.0% 46.0%" data-c="78.0,46.0"><img class="ph" src="img/fold/archivo-4.webp" alt="" style="transform-origin:53.0% 32.8%" data-c="53.0,32.8"><img class="ph" src="img/fold/archivo-5.webp" alt="" style="transform-origin:22.9% 41.9%" data-c="22.9,41.9"><img class="ph" src="img/fold/archivo-6.webp" alt="" style="transform-origin:24.9% 68.3%" data-c="24.9,68.3"><img class="ph" src="img/fold/archivo-7.webp" alt="" style="transform-origin:41.0% 24.9%" data-c="41.0,24.9"><img class="ph" src="img/fold/archivo-8.webp" alt="" style="transform-origin:83.9% 73.7%" data-c="83.9,73.7"><img class="ph" src="img/fold/archivo-9.webp" alt="" style="transform-origin:12.8% 56.3%" data-c="12.8,56.3"><img class="ffr" src="img/fold/front.webp" alt=""><img class="fcl" src="img/fold/clic.webp" alt="">
+</div>
+<button class="fopen" id="fopen">Abrir portafolio →</button>
+<span class="fhint">aquí guardo lo que he hecho</span>
+</div>
+<button id="introSkip">Saltar intro</button></div>
+<script>
+{
+const box=document.getElementById("intro"),root=document.documentElement,fs=document.getElementById("fs"),svg=box.querySelector(":scope>svg");
+box.classList.add("live");
+let raf=0,t=0,last=0,gate=false;
+const vis=()=>{last=0};
+const done=()=>{try{sessionStorage.setItem("tmIntro","1")}catch(_){}if(!box.isConnected)return;cancelAnimationFrame(raf);box.remove();root.style.overflow="";removeEventListener("visibilitychange",vis)};
+let seen=false;try{seen=sessionStorage.getItem("tmIntro")==="1"}catch(_){}
+if(seen||matchMedia("(prefers-reduced-motion: reduce)").matches){box.remove()}else{
+root.style.overflow="hidden";
+const e=v=>.5-.5*Math.cos(Math.PI*Math.min(1,Math.max(0,v)));
+const ps=[...box.querySelectorAll(".ln path")].map(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L;return [p,L,+p.dataset.d]});
+const ln=box.querySelector(".ln"),fl=box.querySelector(".fl"),fold=fs.querySelector(".fold2"),phs=[...fs.querySelectorAll(".ph")],btn=document.getElementById("fopen"),hint=fs.querySelector(".fhint");
+const ez="cubic-bezier(.2,.7,.2,1)";
+const showFolder=()=>{svg.remove();fs.hidden=false;
+ fold.animate([{transform:"translateY(60px) rotate(2deg)",opacity:0},{transform:"none",opacity:1}],{duration:800,easing:ez,fill:"backwards"});
+ phs.forEach((p,i)=>p.animate([{transform:"translateY(55%)",opacity:0},{transform:"none",opacity:1}],{duration:700,delay:350+i*90,easing:ez,fill:"backwards"}));
+ [btn,hint].forEach((x,i)=>x.animate([{transform:"translateY(14px)",opacity:0},{transform:"none",opacity:1}],{duration:500,delay:900+i*120,easing:ez,fill:"backwards"}));
+ setTimeout(()=>btn.focus({preventScroll:true}),950)};
+const step=now=>{
+ if(document.hidden){last=0;raf=requestAnimationFrame(step);return}
+ if(last)t+=Math.min(now-last,50);last=now;
+ for(const [p,L,d] of ps)p.style.strokeDashoffset=L*(1-e((t-d)/2650));
+ const f=e((t-3100)/700);fl.style.opacity=f;ln.style.opacity=1-f;
+ svg.style.opacity=1-e((t-4300)/500);
+ if(t>=4800){showFolder();return}
+ raf=requestAnimationFrame(step)};
+btn.addEventListener("click",()=>{if(gate)return;gate=true;
+ [btn,hint].forEach(x=>x.animate([{opacity:1},{opacity:0}],{duration:200,fill:"forwards"}));
+ const W=innerWidth,H=innerHeight;
+ phs.forEach((p,i)=>{const [cx,cy]=p.dataset.c.split(",").map(Number);let dx=(cx-50)/50,dy=(cy-55)/50-.6;const L=Math.hypot(dx,dy)||1;dx/=L;dy/=L;const r=dx*40;
+  p.animate([{transform:"none"},{transform:`translate(${dx*W*.18}px,${dy*H*.18}px) rotate(${r*.35}deg) scale(1.08)`,offset:.4},{transform:`translate(${dx*W*.95}px,${dy*H*.95}px) rotate(${r}deg) scale(1.3)`,opacity:.9}],{duration:1300,delay:i*55,easing:"cubic-bezier(.3,.1,.3,1)",fill:"forwards"})});
+ fold.querySelectorAll(".fbk,.ffr,.fcl").forEach(x=>x.animate([{transform:"none",opacity:1},{transform:"translateY(80vh) rotate(5deg)",opacity:0}],{duration:900,delay:380,easing:"cubic-bezier(.5,0,.75,0)",fill:"forwards"}));
+ box.animate([{opacity:1},{opacity:0}],{duration:600,delay:1050,fill:"forwards"}).onfinish=done;
+});
+addEventListener("visibilitychange",vis);
+document.getElementById("introSkip").onclick=done;
+raf=requestAnimationFrame(step)}
+}
+</script>
+
+<style>
+header{position:sticky;top:0;z-index:30;background:rgba(11,11,11,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo img{height:30px;width:auto}
+#ntog{position:relative;z-index:3;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:var(--or);color:#0b0b0b;font:700 15px "Space Grotesk",sans-serif;cursor:pointer}
+#ntog:focus-visible,#npan a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#npan{position:absolute;top:calc(100% + 10px);right:clamp(16px,4vw,40px);z-index:2;width:min(400px,calc(100vw - 32px));background:var(--paper);color:#0b0b0b;padding:18px;border-radius:2em;transform-origin:top right;visibility:hidden;font-size:16px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+#npan ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#npan a{display:flex;align-items:center;justify-content:space-between;min-height:52px;border-radius:1.2em;background:var(--or);color:#0b0b0b;font:400 clamp(21px,2.4vw,26px) Anton,sans-serif;text-transform:uppercase;text-decoration:none;padding:6px 20px}
+#npan a::after{content:"→";font:700 18px "Space Grotesk",sans-serif;transition:transform .2s}
+#npan a:hover{background:#0b0b0b;color:var(--or)}#npan a:hover::after{transform:translateX(5px)}
+#npan p{margin:14px 6px 2px;font-size:14px;font-weight:700;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#npan p a{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+header .wrap.nav{position:relative}
+</style>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio" aria-label="TronksMark, inicio"><img src="img/logotm.png" alt="TronksMark" width="74" height="30"></a>
+<button id="ntog" aria-expanded="false" aria-controls="npan">Explorar +</button>
+<div id="npan" inert><ul id="nops"></ul><p><span>Crear, sentir y expresar.</span><a href="https://www.instagram.com/tronks_mark/" target="_blank" rel="noopener">@tronks_mark</a></p></div>
+</div></header>
+
+<style>
+.hero{padding:clamp(40px,6vw,72px) 0 clamp(56px,8vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(64px,11vw,150px)}
+.hero h1 span{color:var(--or)}
+.htitle img{width:min(100%,520px);height:auto}
+.hero .lead{margin:24px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.collage{position:relative;aspect-ratio:1/1.1;width:100%;max-width:520px;justify-self:center}
+.pol{position:absolute;background:var(--paper);padding:9px 9px 34px;box-shadow:0 16px 34px rgba(0,0,0,.65)}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol::before{content:"";position:absolute;top:-11px;left:50%;width:64px;height:22px;translate:-50% 0;rotate:-4deg;background:rgba(239,238,233,.6);z-index:1}
+.pol i{position:absolute;bottom:6px;left:12px;font:400 15px "Permanent Marker",cursive;color:#1a1a1a;font-style:normal}
+.c1{width:56%;height:60%;left:0;top:2%;rotate:-6deg}
+.c2{width:50%;height:54%;right:0;top:16%;rotate:5deg;z-index:2}
+.c3{width:46%;height:46%;left:22%;bottom:0;rotate:-2deg;z-index:3}
+.stamp{position:absolute;right:2%;bottom:4%;z-index:4;font-size:clamp(24px,3.6vw,38px);rotate:-8deg}
+.sigtm{position:absolute;right:0;bottom:-9%;z-index:6;width:clamp(150px,19vw,240px);height:auto;rotate:-6deg;pointer-events:none;overflow:visible}
+.pp{background:none;padding:0;box-shadow:none;height:auto!important;rotate:0deg!important;filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}.pp::before{display:none}.pp img{height:auto;object-fit:contain}.pp.c1{width:62%;left:0;top:0}.pp.c2{width:70%;right:0;top:auto;bottom:4%}.pol.pp.up{box-shadow:none;filter:drop-shadow(0 30px 46px rgba(0,0,0,.75))}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.collage{max-width:430px}}
+</style>
+<section class="hero" id="inicio"><img class="glow g-tl" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862"><img class="glow g-br" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862"><div class="wrap">
+<div>
+<h1 class="htitle"><img src="img/titulo.png?v=2" alt="Portafolio" width="695" height="500"></h1>
+<p class="lead">Soy Hugo, aunque en lo creativo me conocen como TronksMark. Diseño, grabo y edito desde Mocoa, Putumayo. Me mueve entender cómo nacen las ideas y llevarlas a diseños, marcas, videos y experiencias.</p>
+<div class="cta"><a class="btn p" href="#trabajo">Ver trabajo</a><a class="btn" href="#contacto">Trabajemos juntos</a></div>
+</div>
+<div class="collage">
+<div class="pol pp c1"><img src="img/polaroid-1.png" alt="Polaroid de Hugo Daniel con gorra" width="682" height="912"></div>
+<div class="pol pp c2"><img src="img/polaroid-2.png" alt="Polaroids de Hugo Daniel posando" width="809" height="982"></div>
+<svg class="sigtm" viewBox="0 0 441 183" role="img" aria-label="Firma TronksMark"><defs><mask id="sigm" maskUnits="userSpaceOnUse" x="-10" y="-10" width="461" height="203"><g fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M4.7 84.3 L5.3 80.7 L11.7 75.3 L13.7 75.0 L15.3 73.3 L17.0 73.3 L29.3 68.7 L41.0 66.3 L45.3 64.7 L58.0 62.7 L59.3 61.7 L67.7 60.7 L68.7 59.7 L73.0 59.3 L77.3 57.7 L82.0 57.3 L87.3 55.7 L93.3 55.3 L94.3 56.3"/><path d="M5.0 84.7 L6.0 86.3 L11.7 89.3 L14.3 89.3 L17.7 90.7 L33.0 90.7 L34.3 89.7 L37.0 89.7 L51.3 85.3"/><path d="M75.0 163.0 L73.7 162.0 L72.7 159.3 L72.7 156.7 L69.7 148.3 L69.3 144.7 L67.3 139.3 L67.3 136.7 L60.3 117.3 L51.7 84.3 L53.7 81.7 L57.3 79.7 L61.0 78.7 L64.3 76.7 L66.0 76.7 L67.3 75.3 L69.0 75.3 L73.0 73.3 L75.0 73.3 L77.3 68.3 L78.7 68.3 L81.3 66.3 L92.0 61.3 L94.7 56.7 L107.7 52.0 L110.3 50.3 L112.0 50.3 L117.3 47.7"/><path d="M95.3 139.3 L94.3 136.3 L92.7 120.7 L89.7 119.7 L88.3 118.3 L81.0 89.0 L79.7 77.3 L78.3 75.0 L75.3 73.7"/><path d="M104.0 86.0 L101.7 94.7 L98.0 96.7 L96.7 99.3 L96.7 102.0 L95.7 103.3 L94.7 109.3 L94.3 119.0 L93.0 120.3"/><path d="M102.0 94.7 L103.3 96.0 L102.7 110.3 L104.0 113.3 L105.7 113.7 L110.0 112.3 L110.3 110.7 L116.3 104.7 L119.3 103.3"/><path d="M145.0 5.0 L144.3 6.3 L144.7 23.3 L145.7 28.0 L147.3 69.7 L145.3 71.3 L144.7 74.3 L144.7 94.0 L143.3 100.0 L142.7 100.7 L134.0 100.3 L127.7 107.0 L125.3 107.7 L122.7 107.0 L119.7 103.3 L120.3 101.0 L120.3 96.3 L123.3 91.0 L123.7 89.0"/><path d="M134.3 72.7 L130.3 78.3 L130.3 79.3 L124.3 81.7 L123.3 86.3 L124.0 88.7 L129.3 85.7 L130.3 79.7"/><path d="M159.7 126.3 L158.3 103.0 L154.7 100.7 L154.7 97.7 L153.7 96.3 L153.7 91.7 L152.7 90.3 L152.7 84.3 L151.7 83.0 L150.7 71.7 L147.7 69.7"/><path d="M168.3 66.3 L164.3 80.3 L164.3 83.0 L162.3 90.3 L161.3 101.0 L160.3 102.7 L158.7 103.0"/><path d="M160.7 102.7 L167.7 101.3 L189.3 85.7 L194.3 85.0 L195.0 88.7 L194.7 107.3 L195.7 109.7 L195.7 116.3 L197.7 119.3"/><path d="M198.3 122.3 L198.0 119.7 L201.3 117.7 L210.7 94.3 L213.0 91.7 L214.0 85.3 L216.3 79.7 L218.3 77.7 L218.3 75.7 L229.7 60.3"/><path d="M206.3 167.7 L209.3 161.7 L210.3 156.7 L214.3 148.0 L215.3 143.3 L217.3 140.0 L217.3 138.3 L222.3 127.0 L222.3 125.3 L239.0 90.7 L239.7 85.3 L234.3 85.3 L221.0 91.3 L213.3 92.0"/><path d="M262.0 61.0 L261.3 62.7 L262.7 67.3 L263.7 78.0 L261.7 80.0 L262.0 86.7 L264.3 86.3"/><path d="M266.0 176.7 L267.0 163.0 L266.7 150.3 L267.7 147.3 L267.7 139.7 L266.7 135.3 L265.7 117.7 L264.0 110.3 L263.7 102.3 L262.7 98.3 L262.0 87.0"/><path d="M279.3 123.7 L279.3 118.7 L276.3 117.0 L268.7 87.3 L268.7 84.7 L267.7 83.7 L267.7 80.7 L265.3 78.3 L264.0 78.0"/><path d="M279.7 118.7 L281.7 117.3 L281.7 113.7 L282.7 112.3 L282.7 106.7 L283.7 105.7 L285.7 86.3 L288.3 84.0"/><path d="M288.7 51.3 L288.7 83.7 L291.7 85.7 L293.0 103.0 L293.7 103.7 L295.0 118.0 L295.7 118.7 L295.7 124.0 L299.3 127.3 L302.3 125.0 L302.7 115.3 L305.0 106.3 L307.0 103.3 L309.0 102.7 L311.3 103.3 L313.7 107.7 L313.7 110.3 L316.7 112.7 L317.7 112.7 L318.3 115.7 L318.7 123.0 L316.7 125.0 L316.3 137.0 L315.0 142.7 L308.0 145.0 L304.7 144.7 L301.7 143.0 L299.7 127.7"/><path d="M307.3 176.7 L308.3 173.7 L305.3 172.0 L300.7 150.3 L300.3 144.0 L301.3 143.0"/><path d="M308.7 173.7 L310.7 172.0 L313.7 162.0 L313.7 159.3 L314.7 158.0 L316.0 145.0 L315.3 142.7"/><path d="M330.0 141.7 L329.3 140.3 L329.7 137.7 L326.7 136.3 L325.3 134.3 L323.0 126.0 L319.0 123.0"/><path d="M331.3 94.7 L331.3 98.7 L332.3 100.0 L332.3 109.7 L333.3 111.0 L334.7 132.0 L331.7 134.0 L331.7 136.0 L330.0 137.3"/><path d="M339.7 143.3 L340.3 142.0 L340.0 134.7 L338.3 133.3 L336.3 133.3 L335.0 132.0"/><path d="M340.7 25.0 L341.7 35.0 L339.3 36.3 L339.0 44.7 L339.7 57.3 L340.3 58.3 L340.7 67.0 L341.7 70.7 L341.7 79.3 L342.7 81.7 L343.3 116.7 L342.7 120.3 L342.7 132.7 L340.3 134.3"/><path d="M342.0 35.0 L345.3 37.7 L346.7 47.3 L347.7 48.7 L348.7 62.3 L349.7 63.7 L349.7 71.3 L350.7 74.3 L350.7 85.3 L351.7 86.7 L351.7 95.3 L353.0 100.3 L354.3 101.7"/><path d="M354.0 126.0 L357.0 123.7 L356.3 122.3 L356.7 111.0 L354.7 107.3 L354.7 102.0 L358.7 100.0 L363.7 95.3 L371.0 93.3 L380.0 82.7 L391.3 71.3"/><path d="M357.0 110.7 L364.0 106.7 L369.3 99.7 L371.0 93.7"/><path d="M358.7 163.3 L359.3 162.0 L359.3 156.7 L358.7 155.3 L358.7 137.3 L358.0 136.0 L357.3 124.0"/><path d="M436.3 166.3 L424.0 158.3 L411.0 148.0 L386.3 125.3 L377.3 118.3 L372.3 116.7 L367.7 117.3 L364.7 119.3 L360.3 120.3 L357.3 122.7"/></g></mask></defs><image href="img/firma-tm.png" width="441" height="183" mask="url(#sigm)"/></svg><span class="drag hand" aria-hidden="true">↑ ¡muévelas!</span>
+</div>
+</div></section>
+
+<style>
+.htag{display:inline-block;font:400 .26em "Permanent Marker",cursive;color:var(--or);text-transform:none;rotate:-7deg;vertical-align:top;margin-left:.2em;letter-spacing:0}
+#clientes .htag{color:#ff5a1f}
+.drag{position:absolute;left:10%;top:80%;z-index:6;font-size:17px;rotate:-6deg;display:none;pointer-events:none}
+@media(pointer:coarse){.pol,.pol img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}.drag{display:block;top:auto;bottom:-34px;left:0;font-size:0;rotate:0deg;opacity:.55}.drag::after{content:"mantén presionada una foto para moverla";font:400 12px "Space Grotesk",sans-serif;color:var(--soft);letter-spacing:.3px}}
+@media(pointer:fine){.drag{display:block}.pol{cursor:grab;touch-action:none}.pol:active{cursor:grabbing}}
+.pol{transition:box-shadow .2s}.pol.up{box-shadow:0 28px 50px rgba(0,0,0,.7)}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--or);transform-origin:left;transform:scaleX(0);z-index:40;pointer-events:none}
+#cur{position:fixed;top:0;left:0;width:84px;height:84px;margin:-42px 0 0 -42px;border-radius:50%;background:var(--or);color:#0b0b0b;display:grid;place-items:center;font:700 13px "Space Grotesk",sans-serif;pointer-events:none;z-index:45;transform:scale(0);transition:transform .25s cubic-bezier(.2,.7,.2,1)}
+#cur.on{transform:scale(1)}#cur.dk{background:#0b0b0b;color:#efeee9;font-size:16px;letter-spacing:2px}
+@media(pointer:fine){.vtrack{cursor:none}}
+html .rv.rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+html .rv.rv.in{opacity:1;transform:none}
+.item:hover img{transform:translateY(-6px) rotate(-1.2deg) scale(1.02)}
+.cl article{transition:background .25s,transform .25s}
+.cl article:hover{background:#fff;transform:translateY(-4px)}
+.chips span{transition:background .2s,color .2s,transform .2s}
+.chips span:hover{background:var(--or);color:#0b0b0b;border-color:var(--or);transform:rotate(-3deg)}
+.me{transition:rotate .4s}.me:hover{rotate:2deg}
+</style>
+<div id="bar" aria-hidden="true"></div><div id="cur" aria-hidden="true">VER</div>
+<style>
+.hero,#trabajo,#video,#contacto{position:relative;overflow:hidden}
+.hero>.wrap,#trabajo>.wrap,#video>.wrap,#contacto>.wrap{position:relative;z-index:1}
+.glow{position:absolute;z-index:0;height:auto;pointer-events:none;mix-blend-mode:screen;animation:gfloat 9s ease-in-out infinite alternate}
+.g-tl{left:-7%;top:-9%;width:clamp(200px,26vw,380px);rotate:-12deg}
+.g-br{right:-15%;bottom:-26%;width:clamp(220px,30vw,430px);rotate:168deg;animation-delay:-4s}
+.g-tr{right:-9%;top:2%;width:clamp(180px,22vw,320px);opacity:.4;rotate:24deg;animation-delay:-2s}
+.g-vr{left:-9%;bottom:-8%;width:clamp(180px,22vw,320px);opacity:.45;rotate:-150deg;animation-delay:-6s}
+.g-cl{right:-7%;top:-12%;width:clamp(200px,26vw,380px);opacity:.6;rotate:200deg;animation-delay:-3s}
+@keyframes gfloat{from{transform:translate(0,0) scale(1)}to{transform:translate(14px,-18px) scale(1.06)}}
+@media(max-width:700px){.g-tl{left:-18%;top:-6%}.g-br{right:-38%;bottom:-16%;opacity:.7}.g-tr,.g-vr{opacity:.3}}
+</style>
+<style>
+.band{background:var(--or);color:#0b0b0b;overflow:hidden;padding:14px 0;border-block:2px solid #0b0b0b}
+.track{display:flex;width:max-content;animation:run 60s linear infinite}
+.track span{font:400 clamp(24px,3.4vw,38px) Anton,sans-serif;text-transform:uppercase;padding-right:28px;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="band" aria-hidden="true"><div class="track" id="track"></div></div>
+
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:0 18px;border:2px solid var(--line);background:none;color:var(--ink);font:700 14px "Space Grotesk",sans-serif;cursor:pointer;text-transform:uppercase}
+.filters button[aria-pressed=true]{background:var(--ink);color:#0b0b0b;border-color:var(--ink)}
+.grid{columns:3 280px;column-gap:18px}
+.item{break-inside:avoid;margin:0 0 18px;display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:zoom-in}
+.item img{width:100%;height:auto;transition:transform .25s,filter .25s;background:#151515}
+.item:hover img{transform:translateY(-4px);filter:contrast(1.08)}
+.cap{display:flex;justify-content:space-between;gap:12px;padding:10px 2px 0;font-size:15px}
+.cap span{color:var(--soft);text-align:right}
+</style>
+
+<style>
+#manif{background:var(--paper);color:#0b0b0b;padding:clamp(80px,12vw,160px) 0}
+#manif h2{font-size:clamp(44px,8.4vw,120px);line-height:1;text-transform:none}
+#manif .mline{display:block;position:relative;width:max-content;max-width:100%}
+#manif em{font:italic 400 1.08em "Instrument Serif",Georgia,serif;text-transform:none;letter-spacing:-.01em;color:#ff5a1f}
+#manif{position:relative;overflow:hidden}#manif>.wrap{position:relative;z-index:1}#mtrail{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#manif small{display:block;margin-top:36px;font:700 13px "Space Grotesk",sans-serif;letter-spacing:1px}
+</style>
+<section id="manif"><canvas id="mtrail" aria-hidden="true"></canvas><div class="wrap">
+<h2 id="mh"><span class="mline">Crear, <em>sentir</em> y expresar.</span><span class="mline">Si tu marca no se <em>siente</em>,</span><span class="mline">no se <em>recuerda</em>.</span><span class="mline">Hagamos que la <em>recuerden</em>.</span></h2>
+
+</div></section>
+
+
+
+<section class="ss" id="trabajo" aria-label="Trabajo"><img class="glow g-tr" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862"><div class="wrap stabs" role="tablist" aria-label="Tipo de trabajo"><button role="tab" id="tab-0" aria-selected="true" aria-controls="sl-dis" data-go="0">Diseño<small></small></button><button role="tab" id="tab-1" aria-selected="false" aria-controls="fotografia" data-go="1" tabindex="-1">Fotografía<small></small></button></div><div class="slides" id="slides">
+<div class="slide" id="sl-dis"><div class="wrap">
+<div class="sinfo"><span class="sk">01 — DISEÑO</span><h2>Diseño <span class="htag">pósters &amp; flyers</span></h2><p class="lead">Piezas para redes, flyers, presentaciones y carruseles para las marcas con las que trabajo, y diseños artísticos donde experimento sin reglas. Toca un grupo para ver todas sus piezas.</p>
+<div class="snow" aria-live="polite"></div><ol class="sidx"></ol></div>
+<div class="svp" tabindex="0" aria-label="Galería de diseño: usa la rueda del mouse o las flechas"><div class="strk"></div><span class="shint hand" aria-hidden="true">↕ gira la rueda aquí</span></div>
+</div></div>
+<div class="slide" id="fotografia" inert><div class="wrap">
+<div class="sinfo"><span class="sk">02 — FOTOGRAFÍA</span><h2>Fotografía <span class="htag">lo que veo</span></h2><p class="lead">Fotografía de comida, bebida y producto para los negocios con los que trabajo. Busco que cada plato se vea tan bien como sabe, cuidando la luz, el color y el detalle. Toca un grupo para ver todas sus fotos.</p>
+<div class="snow" aria-live="polite"></div><ol class="sidx"></ol></div>
+<div class="svp" tabindex="0" aria-label="Galería de fotografía: usa la rueda del mouse o las flechas"><div class="strk"></div><span class="shint hand" aria-hidden="true">↕ gira la rueda aquí</span></div>
+</div></div>
+</div></section>
+
+<style>
+.ss{position:relative;overflow:hidden;border-top:1px solid var(--line);padding:0}
+.slides{display:flex;width:200%;transition:transform 1s cubic-bezier(.77,0,.18,1)}.slides.at1{transform:translateX(-50%)}
+.stabs{position:relative;z-index:2;display:flex;gap:clamp(18px,3vw,40px);padding-top:clamp(56px,8vw,96px);background:linear-gradient(var(--line),var(--line)) bottom/100% 1px no-repeat;background-origin:content-box;background-clip:content-box}
+.stabs button{all:unset;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:0 0 14px;margin-bottom:-1px;border-bottom:3px solid transparent;font:400 clamp(30px,4.4vw,56px)/1 Anton,sans-serif;text-transform:uppercase;color:#5d5c58;transition:color .25s,border-color .25s}
+.stabs button small{white-space:nowrap;font:700 12px "Space Grotesk",sans-serif;letter-spacing:1px;color:inherit}
+.stabs button:hover{color:var(--ink)}
+.slide .sk,.slide .sinfo>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:560px){.stabs button{font-size:30px;flex-direction:column;gap:4px}}
+.stabs button[aria-selected=true]{color:var(--ink);border-color:var(--or)}.stabs button[aria-selected=true] small{color:var(--or)}
+.stabs button:focus-visible{outline:2px solid var(--or);outline-offset:4px}
+.slide{width:50%;flex:none;position:relative;padding:clamp(14px,1.5vw,20px) 0 clamp(64px,9vw,110px);transition:opacity .6s}.slide[inert]{opacity:.25}
+.snext{position:absolute;top:50%;z-index:3;translate:0 -50%;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:56px;padding:12px 20px;border:0;background:var(--or);color:#0b0b0b;cursor:pointer;font:700 12px "Space Grotesk",sans-serif;letter-spacing:1px;text-transform:uppercase;transition:padding .25s}
+.snext b{font:400 22px Anton,sans-serif;letter-spacing:.5px}
+.snext.nx{right:0;border-radius:14px 0 0 14px}.snext.pv{left:0;border-radius:0 14px 14px 0}
+.snext.nx:hover{padding-right:30px}.snext.pv:hover{padding-left:30px}.snext:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.slide>.wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.sinfo{display:flex;flex-direction:column;gap:18px;padding-top:clamp(4px,1vw,12px)}
+.sk{font:700 13px "Space Grotesk",sans-serif;letter-spacing:1.5px;color:var(--soft)}
+.snow{border-top:2px solid var(--ink);padding-top:16px;min-height:120px}
+.snow .n{display:block;font:400 54px/1 Anton,sans-serif;color:var(--or)}.snow .n small{font-size:20px;color:var(--soft);margin-left:4px}
+.snow b{display:block;margin-top:8px;font:400 clamp(26px,2.6vw,34px)/1 Anton,sans-serif;text-transform:uppercase}
+.snow span{display:block;margin-top:6px;color:var(--soft)}
+.sidx{list-style:none;margin:0;padding:0;columns:2;column-gap:22px;font-size:14px}
+.sidx .scat{break-after:avoid;margin-top:10px;font:700 11px "Space Grotesk",sans-serif;letter-spacing:1.2px;color:var(--or);text-transform:uppercase}.sidx .scat:first-child{margin-top:0}.sidx li{break-inside:avoid}
+.sidx button{all:unset;display:block;padding:5px 0;color:var(--soft);cursor:pointer}
+.sidx button:hover,.sidx button:focus-visible{color:var(--ink)}.sidx button:focus-visible{outline:2px solid var(--or)}
+.sidx button[aria-current=true]{color:var(--ink);font-weight:700}.sidx button[aria-current=true]::before{content:"→ ";color:var(--or)}
+.svp{position:relative;height:min(78vh,780px);overflow:hidden;perspective:1100px;-webkit-mask-image:linear-gradient(transparent,#000 4%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 4%,#000 86%,transparent);outline:none}
+.svp:focus-visible{box-shadow:inset 0 0 0 2px var(--or)}
+.strk{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:60px;will-change:transform}
+.sitem{all:unset;display:block;width:min(70%,400px);cursor:zoom-in;transform-origin:center;will-change:transform}
+.sitem.wide{width:86%}
+.sitem img{display:block;width:100%;height:auto;background:#151515}
+.shint{position:absolute;right:6px;bottom:10px;font-size:15px;rotate:-4deg;display:none;pointer-events:none}
+@media(pointer:fine){.shint{display:block}.sitem{cursor:none}}
+@media(max-width:860px){.slide>.wrap{grid-template-columns:minmax(0,1fr)}.snext{position:relative;top:auto;translate:none;margin:24px clamp(16px,4vw,40px) 0;border-radius:14px}.snext.nx{right:auto;margin-left:auto}.snext.pv{left:auto}.slide{display:flex;flex-direction:column}.sidx{display:none}.svp{height:auto;overflow-x:auto;overflow-y:hidden;-webkit-mask-image:none;mask-image:none;scroll-snap-type:x mandatory;perspective:none}.strk{position:static;flex-direction:row;align-items:center;gap:32px;padding:0 12vw;transform:none!important}.sitem,.sitem.wide{flex:none;width:76vw;scroll-snap-align:center;transform:none!important;opacity:1!important}.shint{display:none}.snow{min-height:0}}
+</style>
+<style>
+#video{border-top:0;background:var(--bg);color:var(--ink);padding-top:0}#video>.wrap{background:var(--or);color:#0b0b0b;box-shadow:0 0 0 100vmax var(--or);clip-path:inset(0 -100vmax);padding-top:clamp(64px,10vw,120px);padding-bottom:clamp(44px,6vw,72px)}#video h2{color:#0b0b0b}#video .htag{color:#efeee9}#video .lead{color:#2a1208}#video .g-vr{opacity:.5;bottom:-4%}
+#video .g-v1{position:absolute;z-index:0;right:-4%;top:6%;width:clamp(180px,24vw,340px);rotate:150deg;mix-blend-mode:multiply;opacity:.45;animation-delay:-5s}
+#video>.wrap>:not(.glow){position:relative;z-index:1}
+#video .g-v2{left:-11%;top:40%;width:clamp(200px,26vw,380px);rotate:30deg;opacity:.45;animation-delay:-1s}
+@media(max-width:700px){#video .g-v1{right:-22%;top:auto;bottom:-14%}#video .g-v2{left:-30%}}
+.vids{margin-top:clamp(56px,8vw,96px);position:relative;z-index:1;display:grid;gap:clamp(48px,7vw,84px)}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;border-top:2px solid var(--or);padding-top:16px;margin-bottom:22px}
+.vhead small{display:block;font:700 12px "Space Grotesk",sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.vhead b{display:block;color:var(--or);font:400 clamp(40px,6vw,84px)/.95 Anton,sans-serif;text-transform:uppercase;margin-top:6px}
+.vhead i{font:400 clamp(14px,1.5vw,18px) "Permanent Marker",cursive;color:#efeee9;font-style:normal;rotate:-5deg;display:inline-block;margin-top:6px}
+.vhead small,.vhead .vn{color:var(--soft)}.vhead .vn{font:700 12px "Space Grotesk",sans-serif;letter-spacing:1.2px;text-transform:uppercase;white-space:nowrap;padding-bottom:6px}
+.vtrack{--pad:calc(max(0px,(100vw - 1240px)/2) + clamp(16px,4vw,40px));display:flex;align-items:center;gap:14px;padding:0 var(--pad) 6px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.vtrack::-webkit-scrollbar{display:none}.vsw{font-style:normal}
+.vtrack.grab{scroll-snap-type:none;cursor:grabbing}
+.vcard{position:relative;flex:0 0 auto;height:clamp(380px,62vh,580px);aspect-ratio:9/16;margin:0;border-radius:16px;overflow:hidden;background:#0b0b0b;scroll-snap-align:start;isolation:isolate}
+.vcard.wide{aspect-ratio:16/9}
+.vcard video{width:100%;height:100%;object-fit:cover;display:block;background:#0b0b0b}
+.vcard::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(transparent,rgba(0,0,0,.65));pointer-events:none}
+.vcard figcaption{position:absolute;left:0;right:0;bottom:16px;z-index:2;text-align:center;color:#efeee9;font:700 11px/1.35 "Space Grotesk",sans-serif;letter-spacing:1.4px;text-transform:uppercase;pointer-events:none}
+.vcard figcaption span{display:block;font-weight:400;opacity:.8}
+.vplay{position:absolute;right:12px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(11,11,11,.55);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:grid;place-items:center;z-index:2;pointer-events:none;transition:opacity .25s,transform .25s}
+.vplay::before{content:"";border-left:11px solid #efeee9;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.vcard.playing .vplay{opacity:0;transform:scale(.8)}
+@media(max-width:700px){.vcard{height:auto;width:62vw}.vcard.wide{width:86vw}}
+</style>
+<section id="video"><img class="glow g-vr" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862"><img class="glow g-v2" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862" loading="lazy"><div class="wrap"><img class="glow g-v1" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862" loading="lazy">
+<h2>En movimiento <span class="htag">rec ●</span></h2>
+<p class="lead" style="margin-top:18px">Reels para restaurantes y marcas: su gente, su cocina y sus historias, grabados y editados por mí de principio a fin. Y, en TronksMark, el detrás de cámaras de cómo creo.</p>
+</div><div class="vids" id="vids"></div></section>
+
+<style>
+#clientes{background:var(--paper);color:#0b0b0b}
+#clientes .lead{color:#3a3a36}
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:2px;margin-top:40px;background:#0b0b0b;border:2px solid #0b0b0b}
+.cl article{background:var(--paper);padding:26px 22px;display:flex;flex-direction:column;gap:10px}
+.cl h3{font-size:34px}
+.cl .role{font-weight:700;font-size:14px;text-transform:uppercase}
+.cl .role b{color:var(--or)}
+.cl p{margin:0;color:#3a3a36;font-size:15px}
+.cl a{margin-top:auto;font-weight:700;text-underline-offset:4px}
+.tl{margin-top:48px}
+.tl h3{font-size:28px;margin-bottom:16px}
+.yrs,.bar{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center}
+.yrs div{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#5c5c57}
+.bar{padding:7px 0;border-top:1px solid #d6d4cc;font-size:14px;font-weight:700}
+.bar i{display:block;height:14px;background:#0b0b0b}
+.bar i.on{background:var(--or)}
+@media(max-width:600px){.yrs,.bar{grid-template-columns:96px minmax(0,1fr)}.bar{font-size:13px}}
+</style>
+<section id="clientes"><div class="wrap">
+<h2>Clientes y experiencia <span class="htag">gente real</span></h2>
+<p class="lead" style="margin-top:18px">Más de 6 años como freelancer, trabajando con marcas de la idea a la publicación. Estas son algunas con las que he crecido y construido algo juntos.</p>
+<div class="cl" id="cl"></div>
+<div class="tl"><h3>Línea de tiempo</h3><div class="yrs"><span></span><div id="yrs"></div></div><div id="bars"></div></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(40px,7vw,110px);align-items:start}
+.me{rotate:-2deg;max-width:500px;width:100%;position:relative;filter:drop-shadow(0 16px 30px rgba(0,0,0,.55))}
+.me img{width:100%;height:auto;display:block}
+.me i{position:absolute;bottom:10px;left:16px;font-size:20px;font-style:normal}
+.about .lead{margin:18px 0 0}
+.about h3{font-size:26px;margin:34px 0 12px}
+.edu{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.edu li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.edu span{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:9px 15px;border:2px solid var(--line);font-weight:700;font-size:14px}
+.chips.ps span{border-color:var(--ink)}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}.me{max-width:340px}}
+</style>
+
+
+
+<section id="sobre-mi"><div class="wrap about">
+<div class="me"><img src="img/sobre-mi.webp" alt="Hugo Daniel Velasco trabajando en su escritorio, con el logo de TronksMark" width="631" height="920" loading="lazy"></div>
+<div>
+<h2>Sobre mí <span class="htag">¡hola!</span></h2>
+<p class="lead">Soy diseñador visual y filmmaker. TronksMark nació como mi espacio para experimentar, y hoy es la forma en que trabajo con cada marca: libre, cercana y sin un solo patrón.</p>
+<p class="lead">Me mueven la música, la cultura urbana, la comida y descubrir cómo nacen las ideas de otros. Disfruto el proceso tanto como el resultado, y cada proyecto me deja algo nuevo.</p>
+<h3>Formación</h3>
+<ul class="edu" id="edu"></ul>
+<h3>Programas</h3>
+<div class="chips ps" id="progs"></div>
+<h3>Habilidades</h3>
+<div class="chips" id="skills"></div>
+</div>
+</div></section>
+
+<style>
+#contacto{border-top:1px solid var(--line)}
+#contacto h2{font-size:clamp(60px,11vw,140px)}
+#contacto h2 span{color:var(--or)}
+#contacto .lead{margin-top:20px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:2px;margin-top:40px;background:var(--line);border:2px solid var(--line)}
+.way{background:var(--bg);padding:20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;text-decoration:none}
+.way small{display:block;color:var(--soft);font-size:13px;text-transform:uppercase;font-weight:700}.way strong{font-size:17px;overflow-wrap:anywhere}
+.go{min-height:44px;padding:0 16px;border:0;background:var(--or);color:#0b0b0b;font:700 14px "Space Grotesk",sans-serif;display:inline-flex;align-items:center;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+footer img{height:22px;width:auto;opacity:.8}
+</style>
+<section id="contacto"><img class="glow g-cl" src="img/recurso.png" alt="" aria-hidden="true" width="788" height="862"><div class="wrap">
+<h2>Hablemos<span>.</span> <span class="htag">escríbeme</span></h2>
+<p class="lead">¿Tienes una idea, un lanzamiento o una marca que quieres que la gente recuerde? Escríbeme y la hacemos realidad juntos.</p>
+<div class="ways" id="ways"></div>
+</div></section>
+<footer><div class="wrap"><img src="img/logotm.png" alt="TronksMark" width="54" height="22" loading="lazy"><span>© 2026 TronksMark · Hugo Daniel Velasco Castro · Mocoa, Putumayo</span></div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:50;background:rgba(5,5,5,.94);display:none;align-items:center;justify-content:center;padding:56px 12px 24px}
+#lb.open{display:flex}
+#lb img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain}
+#lb button{position:absolute;min-width:48px;min-height:48px;border:0;background:var(--or);color:#0b0b0b;font:700 18px "Space Grotesk",sans-serif;cursor:pointer}
+#lb{padding:56px 12px 104px}#lbt{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:8px;padding:0 12px;overflow-x:auto}
+#lbt button{position:static;flex:none;min-width:0;min-height:0;width:56px;height:68px;padding:0;border:2px solid transparent;background:#151515;opacity:.55;cursor:pointer}
+#lbt button[aria-current=true]{border-color:var(--or);opacity:1}#lbt img{width:100%;height:100%;object-fit:cover}
+.sgrp{position:relative}.sgrp .sback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.sgrp .b0{rotate:-6deg;translate:-14px 6px}.sgrp .b1{rotate:5deg;translate:14px 4px}
+.sgrp>img:not(.sback){position:relative;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.sgrp:hover .b0{rotate:-10deg;translate:-26px 8px}.sgrp:hover .b1{rotate:9deg;translate:26px 6px}.sgrp .sback{transition:rotate .35s,translate .35s}
+.scount{position:absolute;left:12px;bottom:12px;padding:6px 12px;background:var(--or);color:#0b0b0b;font:700 13px "Space Grotesk",sans-serif;border-radius:999px}
+#lbx{top:8px;right:8px}
+@media(max-width:700px){#lb #lbp,#lb #lbn{min-width:34px;min-height:34px;font-size:14px;opacity:.8}#lb #lbx{min-width:38px;min-height:38px;font-size:15px}#lbc{font-size:14px;right:56px}}
+#lbp{left:8px;top:50%}#lbn{right:8px;top:50%}
+#lbc{position:absolute;top:18px;left:16px;right:72px;font-weight:700}
+</style>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Vista ampliada"><span id="lbc"></span><img id="lbi" alt=""><button id="lbx" aria-label="Cerrar">✕</button><button id="lbp" aria-label="Anterior">←</button><button id="lbn" aria-label="Siguiente">→</button><div id="lbt"></div></div>
+
+<script>
+{
+const D=[["par-3", "Parrilla para compartir", "01 — Amazónico · 3 piezas", 0, 1080, 1350, "jpg", "img/d", 0, [["par-3", "Parrilla para compartir", "Post de lanzamiento", 0, 1080, 1350, "jpg", "img/d"], ["par-4", "Elige tu proteína", "Post informativo", 0, 1080, 1350, "jpg", "img/d"], ["par-5", "Acompañantes", "Post informativo", 0, 1080, 1350, "jpg", "img/d"]], "01 — Amazónico"], ["pres-1", "Presentación Amazónico", "01 — Amazónico · 8 piezas", 0, 1600, 900, "jpg", "img/d", 1, [["pres-1", "Portafolio de servicios", "Presentación · página 1", 0, 1600, 900, "jpg", "img/d"], ["pres-2", "Portafolio de servicios", "Presentación · página 2", 0, 1600, 900, "jpg", "img/d"], ["pres-3", "Portafolio de servicios", "Presentación · página 3", 0, 1600, 900, "jpg", "img/d"], ["pres-4", "Portafolio de servicios", "Presentación · página 4", 0, 1600, 900, "jpg", "img/d"], ["pres-5", "Portafolio de servicios", "Presentación · página 5", 0, 1600, 900, "jpg", "img/d"], ["pres-6", "Portafolio de servicios", "Presentación · página 6", 0, 1600, 900, "jpg", "img/d"], ["pres-7", "Portafolio de servicios", "Presentación · página 7", 0, 1600, 900, "jpg", "img/d"], ["pres-8", "Portafolio de servicios", "Presentación · página 8", 0, 1600, 900, "jpg", "img/d"]], "01 — Amazónico"], ["stp-1", "Si te perdono", "02 — Oculto · 4 piezas", 0, 1050, 1400, "jpg", "img/d", 0, [["stp-1", "Si te perdono", "Carrusel de Instagram · 1 de 4", 0, 1050, 1400, "jpg", "img/d"], ["stp-2", "Si te perdono", "Carrusel de Instagram · 2 de 4", 0, 1050, 1400, "jpg", "img/d"], ["stp-3", "Si te perdono", "Carrusel de Instagram · 3 de 4", 0, 1050, 1400, "jpg", "img/d"], ["stp-4", "Si te perdono", "Carrusel de Instagram · 4 de 4", 0, 1050, 1400, "jpg", "img/d"]], "02 — Oculto"], ["var-aniv", "Flyers y redes", "02 — Oculto · 6 piezas", 0, 1080, 1350, "jpg", "img/d", 0, [["var-aniv", "Oculto 3° aniversario", "Flyer", 0, 1080, 1350, "jpg", "img/d"], ["var-envivo", "En vivo", "Flyer", 0, 787, 1400, "jpg", "img/d"], ["var-historia", "Aniversario", "Historia de Instagram", 0, 787, 1400, "jpg", "img/d"], ["var-check", "Checklist", "Post de Instagram", 0, 1080, 1350, "jpg", "img/d"], ["var-moscu", "La Moscú", "Diseño de ingredientes", 0, 1080, 1080, "jpg", "img/d"], ["var-timida", "La Tímida", "Diseño de ingredientes", 0, 958, 1400, "jpg", "img/d"]], "02 — Oculto"], ["who-1", "Who is TronksMark?", "03 — TronksMark · 3 piezas", 0, 1080, 1350, "jpg", "img/d", 0, [["who-1", "Who is TronksMark?", "Carrusel · 1 de 3", 0, 1080, 1350, "jpg", "img/d"], ["who-2", "Who is TronksMark?", "Carrusel · 2 de 3", 0, 1080, 1350, "jpg", "img/d"], ["who-3", "Who is TronksMark?", "Carrusel · 3 de 3", 0, 1080, 1350, "jpg", "img/d"]], "03 — TronksMark"], ["cro-azul-2", "C.R.O", "04 — Artísticos · 3 piezas", 0, 1018, 1400, "jpg", "img/d", 0, [["cro-azul-2", "Crackero C.R.O", "Parte 2, versión azul", 0, 1018, 1400, "jpg", "img/d"], ["cro-rojo-2", "Crackero C.R.O", "Parte 2, versión roja", 0, 1018, 1400, "jpg", "img/d"], ["camiseta", "Camiseta C.R.O", "Merch · estampado", 0, 1400, 934, "jpg", "img"]], "04 — Artísticos"], ["dune", "DUNE", "04 — Artísticos · 5 piezas", 0, 1002, 1400, "jpg", "img/d", 0, [["dune", "DUNE", "Póster", 0, 1002, 1400, "jpg", "img/d"], ["dune-p1", "DUNE", "Detalle · parte 1", 0, 1167, 1400, "jpg", "img/d"], ["dune-p2", "DUNE", "Detalle · parte 2", 0, 1167, 1400, "jpg", "img/d"], ["dune-p3", "DUNE", "Detalle · parte 3", 0, 1167, 1400, "jpg", "img/d"], ["dune-p4", "DUNE", "Detalle · parte 4", 0, 1167, 1400, "jpg", "img/d"]], "04 — Artísticos"], ["amor", "Amor", "04 — Artísticos · 1 pieza", 0, 990, 1400, "jpg", "img", 0, [["amor", "Amor", "Diseño póster 1", 0, 990, 1400, "jpg", "img"]], "04 — Artísticos"], ["glamur", "Serie artística", "05 — Serie 01–30 · 4 piezas", 0, 1400, 1400, "jpg", "img", 0, [["glamur", "Glamur", "Diseño artístico 03", 0, 1400, 1400, "jpg", "img"], ["nineties", "The Nineties", "Diseño artístico 01", 0, 1400, 1400, "jpg", "img"], ["ultravioleta", "Ultravioleta", "Diseño artístico 02", 0, 1400, 1400, "jpg", "img"], ["razor", "Razor", "Diseño artístico 04", 0, 1400, 1400, "jpg", "img"]], "05 — Serie 01–30"]];
+const F=[["amv-4", "Amazónico varios", "01 — Amazónico · 6 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["amv-4", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"], ["amv-27", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"], ["amv-26", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"], ["amv-17", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"], ["amv-18", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"], ["amv-10", "Amazónico", "Fotografía gastronómica", 0, 933, 1400, "jpg", "img/f"]], "01 — Amazónico"], ["amp-10", "Rack de Pirarucú", "01 — Amazónico · 3 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["amp-10", "Rack de pirarucú", "Fotografía de plato", 0, 933, 1400, "jpg", "img/f"], ["amp-3", "Rack de pirarucú", "Fotografía de plato", 0, 933, 1400, "jpg", "img/f"], ["amp-12", "Rack de pirarucú", "Fotografía de plato", 0, 933, 1400, "jpg", "img/f"]], "01 — Amazónico"], ["amc-5", "Amazónico coctel", "01 — Amazónico · 5 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["amc-5", "Amazónico", "Cocina y coctelería", 0, 933, 1400, "jpg", "img/f"], ["amc-4", "Amazónico", "Cocina y coctelería", 0, 933, 1400, "jpg", "img/f"], ["amc-1", "Amazónico", "Cocina y coctelería", 0, 933, 1400, "jpg", "img/f"], ["amc-2", "Amazónico", "Cocina y coctelería", 0, 933, 1400, "jpg", "img/f"], ["amc-3", "Amazónico", "Cocina y coctelería", 0, 933, 1400, "jpg", "img/f"]], "01 — Amazónico"], ["inf-1", "La Infiltrada", "02 — Oculto · 3 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["inf-1", "La Infiltrada", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"], ["inf-2", "La Infiltrada", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"], ["inf-3", "La Infiltrada", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"]], "02 — Oculto"], ["ocv-1", "Hamburguesas", "02 — Oculto · 4 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["ocv-1", "Trío burger", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"], ["ocv-2", "Trío burger", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"], ["ocv-3", "La Moscú", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"], ["ocv-4", "La Moscú", "Fotografía de producto · Oculto", 0, 933, 1400, "jpg", "img/f"]], "02 — Oculto"], ["ck-2", "Galletas", "03 — Cookiez · 4 fotos", 0, 933, 1400, "jpg", "img/f", 0, [["ck-2", "Cookiez", "Fotografía de producto", 0, 933, 1400, "jpg", "img/f"], ["ck-11", "Cookiez", "Fotografía de producto", 0, 933, 1400, "jpg", "img/f"], ["ck-45", "Cookiez", "Fotografía de producto", 0, 933, 1400, "jpg", "img/f"], ["ck-48", "Cookiez", "Fotografía de producto", 0, 933, 1400, "jpg", "img/f"]], "03 — Cookiez"]];
+const V=[
+["01","Amazónico","Proyecto Investigativo",[["amz-70","Reel 70","Instagram","tall"],["amz-68","Reel 68","Instagram","tall"],["amz-75","Reel 75","Instagram","tall"],["amz-74","Reel 74","Instagram","tall"],["amz-60","Reel 60","Instagram","tall"]]],
+["02","Oculto","Street Food",[["ocu-78","Reel 78","Instagram","tall"],["ocu-76","Reel 76","Instagram","tall"],["ocu-74","Reel 74","Instagram","tall"],["ocu-73","Reel 73","Instagram","tall"],["ocu-fifat","FIFAT","Explicación","tall"]]],
+["03","TronksMark","Marca personal",[["tm-3","Creación de video 3","Reel","tall"],["tm-2","Creación de video 2","Reel","tall"],["tm-4","Creación de video 4","Reel","tall"],["tm-1","Creación de video 1","Reel","tall"]]]
+];
+const C=[
+["Oculto","Street food · Mocoa","Diseñador gráfico · <b>2024–hoy</b>","Construí su identidad desde cero: logo, carta, flyers, fotos y reels. Hoy llevo toda su imagen, en diseño y en video.","https://www.instagram.com/oculto__co/","@oculto__co"],
+["Amazónico","Restaurante · proyecto investigativo","Diseñador gráfico · <b>2023–hoy</b>","Diseño, fotografía y video para contar su cocina y su conexión con el territorio amazónico, desde los platos hasta las presentaciones de marca.","https://www.instagram.com/amazonicorestaurante_/","@amazonicorestaurante_"],
+["Griky","Contenido educativo","Líder creativo · QA · <b>2023–hoy</b>","Lidero la parte creativa de la fábrica de producción, revisando piezas multimedia, audiovisuales y gráficas para grandes universidades y clientes del exterior. Una empresa a la vanguardia de la IA, donde pongo en juego lo que sé y me he especializado en este medio como revisor de calidad.","https://www.griky.co/","griky.co"],
+["Yamaha","Rivera y Flórez · Mocoa","Filmmaker · <b>2024–2025</b>","Grabé y dirigí el contenido de sus redes: producción ágil, con equipo y sin perder calidad.","",""]
+];
+const B=[["Freelance",2020,2026],["Griky",2023,2026],["Amazónico",2023,2026],["Oculto",2024,2026],["Yamaha",2024.7,2025.1]];
+const E=[["Profesional en Diseño Visual","2025–2026"],["Tecnólogo en Gestión de Proyectos Web","2023–2025"],["Técnico en Producción de Piezas Multimedia","2021–2023"]];
+const W=[["Correo","hvelascocastro@gmail.com",""],["WhatsApp","+57 314 800 8786","https://wa.me/573148008786"],["Instagram","@tronks_mark","https://www.instagram.com/tronks_mark/"],["Behance","hugodavelasco","https://www.behance.net/hugodavelasco"]];
+const $=i=>document.getElementById(i);
+$("track").innerHTML=Array(4).fill(["Diseño visual","✕","Audiovisual","✕","Fotografía","✕","Redes sociales","✕","Cultura urbana","✕","Procesos","✕"].map(x=>`<span>${x}</span>`).join("")).join("");
+const src=p=>`${p[7]||"img"}/${p[0]}.${p[6]||"jpg"}`;
+let shown=[];
+
+const lb=$("lb"),li=$("lbi");let cur=0,last=null;
+const open=i=>{cur=(i+shown.length)%shown.length;const p=shown[cur],n=shown.length;li.src=src(p);li.alt=p[1];$("lbc").textContent=`${p[1]} · ${p[2]}${n>1?` · ${cur+1} / ${n}`:""}`;const th=$("lbt");th.innerHTML=n>1?shown.map((q,k)=>`<button data-k="${k}" aria-label="${q[1]}" aria-current="${k===cur}"><img src="${src(q)}" alt=""></button>`).join(""):"";["lbp","lbn"].forEach(id=>$(id).hidden=n<2);lb.classList.add("open");document.body.style.overflow="hidden"};
+const close=()=>{lb.classList.remove("open");document.body.style.overflow="";last?.focus()};
+const pad=n=>String(n).padStart(2,"0"),RMs=matchMedia("(prefers-reduced-motion: reduce)");
+const strip=(sec,items)=>{
+ const vp=sec.querySelector(".svp"),tr=sec.querySelector(".strk"),now=sec.querySelector(".snow"),idx=sec.querySelector(".sidx");
+ tr.innerHTML=items.map((p,i)=>p[9]?`<button class="sitem sgrp${p[8]?" wide":""}" data-i="${i}" aria-label="Ver ${p[1]}: ${p[9].length} ${p[9].length>1?"piezas":"pieza"}">${p[9].slice(1,3).reverse().map((q,k)=>`<img class="sback b${k}" src="${src(q)}" alt="" loading="lazy">`).join("")}<img src="${src(p)}" alt="${p[1]}" width="${p[4]}" height="${p[5]}" loading="lazy"><span class="scount">${p[9].length} ${/foto/.test(p[2])?(p[9].length>1?"fotos":"foto"):(p[9].length>1?"piezas":"pieza")} · ver</span></button>`:`<button class="sitem${p[8]?" wide":""}" data-i="${i}"><img src="${src(p)}" alt="${p[1]}, ${p[2]}" width="${p[4]}" height="${p[5]}" loading="lazy"></button>`).join("");
+ idx.innerHTML=items.map((p,i)=>`${p[10]&&p[10]!==items[i-1]?.[10]?`<li class="scat">${p[10]}</li>`:""}<li><button data-i="${i}" aria-current="false">${p[10]?"":pad(i+1)+" · "}${p[1]}</button></li>`).join("");
+ const els=[...tr.children],ib=[...idx.querySelectorAll("button")];
+ let s=0,ts=0,act=-1,raf=0,K=0;
+ const mob=()=>innerWidth<=860;
+ const setAct=i=>{if(i===act)return;act=i;const p=items[i];now.innerHTML=`<span class="n">${pad(i+1)}<small>/ ${pad(items.length)}</small></span><b></b><span></span>`;now.querySelector("b").textContent=p[1];now.querySelector("span:last-child").textContent=p[2];ib.forEach((b,k)=>b.setAttribute("aria-current",k===i))};
+ const pads=()=>{if(mob()){tr.style.paddingTop=tr.style.paddingBottom="";return}const c=vp.clientHeight/2;tr.style.paddingTop=Math.min(Math.max(0,c-els[0].offsetHeight/2),vp.clientHeight*.05)+"px";tr.style.paddingBottom=Math.max(0,c-els[els.length-1].offsetHeight/2)+"px"};
+ const maxS=()=>Math.max(0,tr.offsetHeight-vp.clientHeight);
+ const frame=()=>{raf=0;
+  if(mob()){const c=vp.scrollLeft+vp.clientWidth/2;let best=0,bd=1e9;els.forEach((e,i)=>{const d=Math.abs(e.offsetLeft+e.offsetWidth/2-c);if(d<bd){bd=d;best=i}});setAct(best);return}
+  const ps=s;s+=(ts-s)*(RMs.matches?1:.1);if(Math.abs(ts-s)<.4)s=ts;const v=s-ps,tt=performance.now();K+=(Math.min(1,Math.abs(v)/6)-K)*(Math.abs(v)>.5?.25:.08);if(K<.004)K=0;const wob=Math.min(.035,Math.abs(v)*.0012)*K,st=Math.min(.08,Math.abs(v)*.002)*K;
+  tr.style.transform=`translateY(${-s}px)`;const c=vp.clientHeight/2;let best=0,bd=1e9;
+  els.forEach((e,i)=>{const y=e.offsetTop+e.offsetHeight/2-s-c,d=Math.max(-1.6,Math.min(1.6,y/c)),ad=Math.abs(d);
+   e.style.transform=RMs.matches||!K?"":`rotateX(${d*34*K}deg) scaleX(${1+(-.14+.2*Math.min(1.3,ad))*K+wob*Math.sin(tt/180+i*1.7)}) scaleY(${1+st})`;e.style.opacity=1-.3*Math.min(1,ad);if(Math.abs(y)<bd){bd=Math.abs(y);best=i}});
+  setAct(best);if(s!==ts||K>0)raf=requestAnimationFrame(frame)};
+ const go=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+ const to=i=>{i=Math.max(0,Math.min(items.length-1,i));const e=els[i];if(mob()){vp.scrollTo({left:e.offsetLeft+e.offsetWidth/2-vp.clientWidth/2,behavior:RMs.matches?"auto":"smooth"});return}ts=Math.max(0,Math.min(maxS(),e.offsetTop+e.offsetHeight/2-vp.clientHeight/2));go()};
+ vp.addEventListener("wheel",e=>{if(mob())return;const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?vp.clientHeight:1),nt=Math.max(0,Math.min(maxS(),ts+dy));if(nt===ts)return;e.preventDefault();ts=nt;go()},{passive:false});
+ vp.addEventListener("keydown",e=>{if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();to(act+1)}if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();to(act-1)}});
+ vp.addEventListener("scroll",go,{passive:true});
+ idx.addEventListener("click",e=>{const b=e.target.closest("button");if(b)to(+b.dataset.i)});
+ tr.addEventListener("click",e=>{const b=e.target.closest(".sitem");if(!b)return;const p=items[+b.dataset.i];last=b;if(p[9]){shown=p[9];open(0)}else{shown=items;open(+b.dataset.i)}$("lbx").focus()});
+ new ResizeObserver(()=>{pads();ts=Math.min(ts,maxS());s=Math.min(s,ts);go()}).observe(vp);
+ pads();go();
+};
+strip($("sl-dis"),D);strip($("fotografia"),F);
+const slides=$("slides"),sl=[$("sl-dis"),$("fotografia")];
+const tabs=[$("tab-0"),$("tab-1")];tabs[0].querySelector("small").textContent=D.length+" grupos";tabs[1].querySelector("small").textContent=F.length+" grupos";
+const goSlide=k=>{slides.classList.toggle("at1",k===1);sl.forEach((x,i)=>i===k?x.removeAttribute("inert"):x.setAttribute("inert",""));tabs.forEach((t,i)=>{t.setAttribute("aria-selected",i===k);t.tabIndex=i===k?0:-1})};
+tabs.forEach((t,i)=>{t.addEventListener("click",()=>goSlide(i));t.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const n=1-i;goSlide(n);tabs[n].focus()}})});
+window.goSlide=goSlide;
+$("lbx").onclick=close;{let sx=0,sy=0,dx=0,on=false;
+lb.addEventListener("touchstart",e=>{if(e.touches.length!==1||e.target.closest("#lbt"))return;on=true;sx=e.touches[0].clientX;sy=e.touches[0].clientY;dx=0;li.style.transition="none"},{passive:true});
+lb.addEventListener("touchmove",e=>{if(!on)return;dx=e.touches[0].clientX-sx;const dy=e.touches[0].clientY-sy;if(Math.abs(dx)>Math.abs(dy))li.style.transform=`translateX(${dx}px)`},{passive:true});
+lb.addEventListener("touchend",()=>{if(!on)return;on=false;li.style.transition="transform .25s";li.style.transform="";if(shown.length>1&&Math.abs(dx)>50)open(cur+(dx<0?1:-1))});}$("lbt").addEventListener("click",e=>{const b=e.target.closest("button");if(b)open(+b.dataset.k)});$("lbp").onclick=()=>open(cur-1);$("lbn").onclick=()=>open(cur+1);
+lb.addEventListener("click",e=>{if(e.target===lb)close()});
+addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowLeft")open(cur-1);if(e.key==="ArrowRight")open(cur+1)});
+$("vids").innerHTML=V.filter(c=>c[3].length).map(c=>`<div class="vgroup"><div class="wrap"><div class="vhead"><div><small>${c[0]} — Cliente</small><b>${c[1]}</b><i>${c[2]}</i></div><span class="vn">${c[3].length} video${c[3].length>1?"s":""}${c[3].length>1?`<em class="vsw"> · desliza →</em>`:""}</span></div></div><div class="vtrack" tabindex="0" aria-label="Videos de ${c[1]}">`+c[3].map(v=>`<figure class="vcard ${v[3]}"><video src="vid/${v[0]}.mp4" poster="vid/${v[0]}.jpg" playsinline preload="none" aria-label="${c[1]} · ${v[1]}"></video><span class="vplay"></span><figcaption>${c[1]}</figcaption></figure>`).join("")+`</div></div>`).join("");
+{const all=[...$("vids").querySelectorAll("video")];
+ all.forEach(v=>{const f=v.parentElement;v.addEventListener("play",()=>f.classList.add("playing"));v.addEventListener("pause",()=>f.classList.remove("playing"));v.addEventListener("ended",()=>f.classList.remove("playing"))});
+ const vo=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting&&!e.target.paused)e.target.pause()}));all.forEach(v=>vo.observe(v));
+ $("vids").querySelectorAll(".vtrack").forEach(tr=>{let dn=0,sx=0,sl=0,mv=0;
+  tr.addEventListener("pointerdown",e=>{if(e.pointerType!=="mouse"||e.button)return;dn=1;mv=0;sx=e.clientX;sl=tr.scrollLeft});
+  addEventListener("pointermove",e=>{if(!dn)return;const d=e.clientX-sx;if(Math.abs(d)>5){mv=1;tr.classList.add("grab")}if(mv)tr.scrollLeft=sl-d});
+  addEventListener("pointerup",()=>{if(!dn)return;dn=0;if(mv){const x=tr.scrollLeft;tr.classList.remove("grab");tr.scrollLeft=x}});
+  tr.addEventListener("click",e=>{if(mv){mv=0;e.preventDefault();return}const f=e.target.closest(".vcard");if(!f)return;const v=f.querySelector("video");
+   if(v.paused){all.forEach(o=>{if(o!==v&&!o.paused)o.pause()});v.play()}else v.pause()});
+  tr.addEventListener("keydown",e=>{if(e.key==="ArrowRight")tr.scrollBy({left:300,behavior:"smooth"});if(e.key==="ArrowLeft")tr.scrollBy({left:-300,behavior:"smooth"})})});
+}
+$("cl").innerHTML=C.map(c=>`<article><h3>${c[0]}</h3><div class="role">${c[2]}</div><p><strong>${c[1]}.</strong> ${c[3]}</p>${c[4]?`<a href="${c[4]}" target="_blank" rel="noopener">Ver ${c[5]}${c[4].includes("instagram")?" en Instagram":""}</a>`:""}</article>`).join("");
+const y0=2020,y1=2027;
+$("yrs").innerHTML=[2020,2022,2024,2026].map(y=>`<span>${y}</span>`).join("");
+$("bars").innerHTML=B.map(b=>`<div class="bar"><span>${b[0]}</span><div><i class="${b[2]>=2026?"on":""}" style="margin-left:${(b[1]-y0)/(y1-y0)*100}%;width:${(Math.min(b[2]+1,y1)-b[1])/(y1-y0)*100}%"></i></div></div>`).join("");
+$("edu").innerHTML=E.map(e=>`<li><strong>${e[0]}</strong><span>Compensar · ${e[1]}</span></li>`).join("");
+$("progs").innerHTML=["Photoshop","Illustrator","Lightroom","Premiere Pro"].map(t=>`<span>${t}</span>`).join("");
+$("skills").innerHTML=["Diseño editorial","Pósters y portadas","Edición de video","Colorización","Dirección de arte","Fotografía","Filmmaker","Creador de contenido","Gestión de proyectos","Producción con IA"].map(t=>`<span>${t}</span>`).join("");
+$("ways").innerHTML=W.map(([l,v,a])=>a?`<a class="way" href="${a}" target="_blank" rel="noopener"><div><small>${l}</small><strong>${v}</strong></div><span class="go">Abrir</span></a>`:`<div class="way"><div><small>${l}</small><strong>${v}</strong></div><button class="go" data-copy="${v}">Copiar</button></div>`).join("");
+$("ways").addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="¡Copiado!"}catch{b.textContent="Cópialo"}setTimeout(()=>b.textContent="Copiar",1800)});
+
+}
+
+{
+const RM=matchMedia("(prefers-reduced-motion: reduce)"),cl=x=>Math.max(0,Math.min(1,x));
+/* Manifiesto: rastro del cursor */
+{
+const M=document.getElementById("manif"),cv=document.getElementById("mtrail"),cx=cv.getContext("2d");
+let pts=[],raf=0,dpr=1;const LIFE=900;
+const size=()=>{dpr=Math.min(2,devicePixelRatio||1);cv.width=M.clientWidth*dpr;cv.height=M.clientHeight*dpr};
+new ResizeObserver(size).observe(M);size();
+const draw=now=>{pts=pts.filter(p=>now-p.t<LIFE);cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,cv.width,cv.height);
+ cx.lineCap="round";cx.lineJoin="round";
+ for(let i=1;i<pts.length;i++){const a=pts[i-1],b=pts[i];if(b.t-a.t>120)continue;const k=1-(now-b.t)/LIFE;
+  cx.strokeStyle=`rgba(255,90,31,${k})`;cx.lineWidth=2+10*k;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}
+ raf=pts.length?requestAnimationFrame(draw):0};
+const add=(x,y)=>{const r=M.getBoundingClientRect();pts.push({x:x-r.left,y:y-r.top,t:performance.now()});if(!raf)raf=requestAnimationFrame(draw)};
+if(!RM.matches){M.addEventListener("pointermove",e=>{if(e.pointerType!=="touch")add(e.clientX,e.clientY)},{passive:true});
+ const tt=e=>{const t=e.touches[0];if(t)add(t.clientX,t.clientY)};M.addEventListener("touchstart",tt,{passive:true});M.addEventListener("touchmove",tt,{passive:true});}
+}
+
+/* Menú de la barra superior */
+const tog=document.getElementById("ntog"),pan=document.getElementById("npan"),ops=document.getElementById("nops");
+ops.innerHTML=[["Diseño","#trabajo"],["Fotografía","#trabajo","1"],["Video","#video"],["Clientes","#clientes"],["Sobre mí","#sobre-mi"],["Contacto","#contacto"]].map(c=>`<li><a href="${c[1]}"${c[2]?` data-slide="${c[2]}"`:` data-slide0="${c[1]==="#trabajo"?1:""}"`}>${c[0]}</a></li>`).join("");
+const btns=[...ops.querySelectorAll("a")];
+const bez=(x,x1=.32,y1=.72,x2=0,y2=1)=>{const f=(t,a,b)=>3*a*(1-t)**2*t+3*b*(1-t)*t*t+t**3;let lo=0,hi=1,t=x;for(let k=0;k<24;k++){t=(lo+hi)/2;f(t,x1,x2)<x?lo=t:hi=t}return f(t,y1,y2)};
+let v=0,op=0,open=false,from=0,ofrom=0,st=0,raf=0;
+const paint=()=>{pan.style.clipPath=`inset(calc(${100*(1-v)}% + ${.5*v}em) round ${4-2*v}em)`;pan.style.transform=`translateY(${7.5*(1-v)}em) scale(${.5+.5*v})`;pan.style.opacity=op;pan.style.visibility=v>.001?"visible":"hidden";
+ btns.forEach((b,i)=>{const q=1-(1-cl((v-.24-i*.06)/.5))**3;b.style.opacity=q;b.style.transform=`translateY(${(1-q)*60}px)`})};
+const step=now=>{const to=open?1:0,u=cl((now-st)/600);v=from+(to-from)*bez(u);op=ofrom+(to-ofrom)*cl((now-st)/200);paint();
+ if(u<1&&!document.hidden)raf=requestAnimationFrame(step);else{v=to;op=to;paint();raf=0}};
+const set=o=>{if(o===open)return;open=o;tog.textContent=o?"Cerrar −":"Explorar +";tog.setAttribute("aria-expanded",o);o?pan.removeAttribute("inert"):pan.setAttribute("inert","");
+ cancelAnimationFrame(raf);if(RM.matches){v=op=o?1:0;paint();return}from=v;ofrom=op;st=performance.now();raf=requestAnimationFrame(step)};
+tog.addEventListener("click",()=>set(!open));
+ops.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;set(false);if(a.dataset.slide)window.goSlide?.(1);else if(a.dataset.slide0)window.goSlide?.(0)});
+document.addEventListener("pointerdown",e=>{if(open&&!pan.contains(e.target)&&!tog.contains(e.target))set(false)});
+document.addEventListener("keydown",e=>{if(!open)return;if(e.key==="Escape"){set(false);tog.focus()}
+ if(e.key==="Tab"){const f=[tog,...btns,pan.querySelector("p a")],i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+paint();
+}
+
+{
+const RM=matchMedia("(prefers-reduced-motion: reduce)"),fine=matchMedia("(pointer:fine)");
+/* barra de progreso */
+const bar=document.getElementById("bar");let pb=0;
+const pr=()=>{pb=0;const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${h>0?scrollY/h:0})`};
+addEventListener("scroll",()=>{if(!pb)pb=requestAnimationFrame(pr)},{passive:true});pr();
+/* aparición al bajar */
+if(!RM.matches){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+ const watch=root=>{(root||document).querySelectorAll("#trabajo h2,#video h2,#clientes h2,#sobre-mi h2,#contacto h2,.lead,.cl article,.bar,.me,.edu li,.way,.tl h3").forEach(el=>{if(el.classList.contains("rv"))return;const sib=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=Math.min(sib,6)*70+"ms";el.classList.add("rv");io.observe(el)})};
+ watch();
+}
+/* polaroids arrastrables y parallax en la portada */
+const col=document.querySelector(".collage"),hero=document.querySelector(".hero");
+if(fine.matches&&!RM.matches&&col){
+ let z=5;
+ col.querySelectorAll(".pol").forEach(p=>{let sx=0,sy=0,ox=0,oy=0,on=false;
+  p.addEventListener("pointerdown",e=>{if(e.pointerType==="touch")return;on=true;p.setPointerCapture(e.pointerId);sx=e.clientX;sy=e.clientY;const t=(p.style.translate||"0px 0px").split(" ");ox=parseFloat(t[0])||0;oy=parseFloat(t[1])||0;p.style.zIndex=++z;p.classList.add("up");e.preventDefault()});
+  p.addEventListener("pointermove",e=>{if(on)p.style.translate=`${ox+e.clientX-sx}px ${oy+e.clientY-sy}px`});
+  const end=()=>{on=false;p.classList.remove("up")};p.addEventListener("pointerup",end);p.addEventListener("pointercancel",end)});
+ hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;col.style.transform=`translate(${x*-18}px,${y*-14}px)`});
+ hero.addEventListener("pointerleave",()=>col.style.transform="");
+ col.style.transition="transform .3s ease-out";
+}
+/* arrastre táctil de polaroids: mantener presionado y arrastrar */
+if(!fine.matches&&!RM.matches&&col){
+ let z=50;
+ col.querySelectorAll(".pol").forEach(p=>{let sx=0,sy=0,ox=0,oy=0,drag=false,tm=0;
+  p.addEventListener("touchstart",e=>{if(e.touches.length!==1)return;const t=e.touches[0];sx=t.clientX;sy=t.clientY;const v=(p.style.translate||"0px 0px").split(" ");ox=parseFloat(v[0])||0;oy=parseFloat(v[1])||0;
+   clearTimeout(tm);tm=setTimeout(()=>{drag=true;p.style.zIndex=++z;p.classList.add("up");navigator.vibrate?.(10)},220)},{passive:true});
+  p.addEventListener("touchmove",e=>{const t=e.touches[0];if(!drag){if(Math.hypot(t.clientX-sx,t.clientY-sy)>8)clearTimeout(tm);return}e.preventDefault();p.style.translate=`${ox+t.clientX-sx}px ${oy+t.clientY-sy}px`},{passive:false});
+  const end=()=>{clearTimeout(tm);drag=false;p.classList.remove("up")};p.addEventListener("touchend",end);p.addEventListener("touchcancel",end);
+  p.addEventListener("contextmenu",e=>e.preventDefault())});
+}
+/* cursor "VER" sobre piezas y videos */
+const cur=document.getElementById("cur");
+if(fine.matches){let cx=0,cy=0,pc=0;
+ addEventListener("pointermove",e=>{cx=e.clientX;cy=e.clientY;const t=e.target.closest?.(".sitem,.vtrack");cur.classList.toggle("on",!!t&&!document.getElementById("lb").classList.contains("open"));cur.classList.toggle("dk",!!t&&t.classList.contains("vtrack"));cur.textContent=t&&t.classList.contains("vtrack")?"‹ · ›":"VER";if(!pc)pc=requestAnimationFrame(()=>{pc=0;cur.style.left=cx+"px";cur.style.top=cy+"px"})},{passive:true});
+ document.addEventListener("pointerleave",()=>cur.classList.remove("on"));
+}
+/* botones magnéticos */
+if(fine.matches&&!RM.matches)document.querySelectorAll(".btn,.go,#ntog").forEach(b=>{
+ b.style.transition="transform .2s ease-out,background .2s,color .2s,border-color .2s";
+ b.addEventListener("pointermove",e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.25}px)`});
+ b.addEventListener("pointerleave",()=>b.style.transform="")});
+}
+
+{
+const sv=document.querySelector(".sigtm"),ps=[...sv.querySelectorAll("mask path")];
+const L=ps.map(p=>p.getTotalLength()),T=L.reduce((a,b)=>a+b,0);
+const full=()=>ps.forEach(p=>{p.style.strokeDasharray="";p.style.strokeDashoffset=""});
+if(matchMedia("(prefers-reduced-motion: reduce)").matches)full();else{
+ ps.forEach((p,i)=>{p.style.strokeDasharray=L[i]+" "+(L[i]+1);p.style.strokeDashoffset=L[i]});
+ const D=2400;let t0=0;
+ const run=now=>{if(!t0)t0=now;const u=Math.min(1,(now-t0)/D),e=1-(1-u)**2;let left=e*T;
+  ps.forEach((p,i)=>{const k=Math.max(0,Math.min(L[i],left));p.style.strokeDashoffset=L[i]-k;left-=L[i]});
+  if(u<1)requestAnimationFrame(run)};
+ const wait=()=>{if(document.getElementById("intro")){setTimeout(wait,150);return}const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){io.disconnect();setTimeout(()=>requestAnimationFrame(run),350)}},{threshold:.6});io.observe(sv)};
+ wait()}
+}
+</script>
+<style>
+#wa{position:fixed;right:clamp(16px,3vw,28px);bottom:clamp(16px,3vw,28px);z-index:44;width:58px;height:58px;border-radius:50%;background:#0b0b0b;color:#fff;display:grid;place-items:center;box-shadow:0 0 0 1.5px rgba(239,238,233,.85),0 10px 26px rgba(0,0,0,.45);transition:transform .25s cubic-bezier(.2,.7,.2,1),background .25s}
+#wa svg{width:30px;height:30px}
+#wa:hover,#wa:focus-visible{transform:scale(1.08);background:var(--or);outline:none}
+@media(max-width:600px){#wa{width:52px;height:52px}#wa svg{width:27px;height:27px}}
+</style>
+<a id="wa" href="https://wa.me/573148008786" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M16 3.5a12.5 12.5 0 0 0-10.8 18.8L3.6 28.4l6.3-1.6A12.5 12.5 0 1 0 16 3.5Z"/><path fill="currentColor" d="M11.9 9.6c-.3-.6-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2l-1.1 1.4c-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.3-.4.4-.6.1-.2.1-.5 0-.7l-1.1-2.7Z"/></svg></a>
+</body>
+</html>
