@@ -478,6 +478,13 @@ const strip=(sec,items)=>{
  const go=()=>{if(!raf)raf=requestAnimationFrame(frame)};
  const to=i=>{i=Math.max(0,Math.min(items.length-1,i));const e=els[i];if(mob()){vp.scrollTo({left:e.offsetLeft+e.offsetWidth/2-vp.clientWidth/2,behavior:RMs.matches?"auto":"smooth"});return}ts=Math.max(0,Math.min(maxS(),e.offsetTop+e.offsetHeight/2-vp.clientHeight/2));go()};
  vp.addEventListener("wheel",e=>{if(mob())return;const dy=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?vp.clientHeight:1),nt=Math.max(0,Math.min(maxS(),ts+dy));if(nt===ts)return;e.preventDefault();ts=nt;go()},{passive:false});
+ {let ly=0,lx=0,vy=0,lt=0,lock=0;
+  vp.addEventListener("touchstart",e=>{if(mob()||e.touches.length!==1)return;ly=e.touches[0].clientY;lx=e.touches[0].clientX;vy=0;lt=performance.now();lock=0},{passive:true});
+  vp.addEventListener("touchmove",e=>{if(mob()||e.touches.length!==1)return;const t=e.touches[0],dy=ly-t.clientY,dx=lx-t.clientX;
+   if(!lock)lock=Math.abs(dx)>Math.abs(dy)?2:1;if(lock===2)return;
+   const nt=Math.max(0,Math.min(maxS(),ts+dy*1.4));ly=t.clientY;lx=t.clientX;if(nt===ts)return;e.preventDefault();
+   const now=performance.now();vy=dy*1.4/Math.max(8,now-lt);lt=now;ts=nt;go()},{passive:false});
+  vp.addEventListener("touchend",()=>{if(mob()||lock!==1)return;ts=Math.max(0,Math.min(maxS(),ts+vy*260));go()},{passive:true});}
  vp.addEventListener("keydown",e=>{if(e.key==="ArrowDown"||e.key==="ArrowRight"){e.preventDefault();to(act+1)}if(e.key==="ArrowUp"||e.key==="ArrowLeft"){e.preventDefault();to(act-1)}});
  vp.addEventListener("scroll",go,{passive:true});
  idx.addEventListener("click",e=>{const b=e.target.closest("button");if(b)to(+b.dataset.i)});
